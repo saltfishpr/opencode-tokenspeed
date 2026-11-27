@@ -79,8 +79,7 @@ export class SpeedTracker {
    */
   onEvent(event: { type: string; created?: number; data?: unknown }): string | null {
     const data = event.data as
-      | { sessionID?: string; delta?: string; started?: number; tokens?: TokenCounts }
-      | undefined;
+      { sessionID?: string; delta?: string; started?: number; tokens?: TokenCounts } | undefined;
     if (!data?.sessionID) return null;
     const now = event.created ?? Date.now();
     const sessionID = data.sessionID;

@@ -16,7 +16,7 @@ Token Speed 是 OpenCode 插件，在会话进行时显示 LLM 输出的实时 t
 ```jsonc
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugins": ["/absolute/path/to/opencode-tokenspeed"]
+  "plugins": ["/absolute/path/to/opencode-tokenspeed"],
 }
 ```
 
@@ -46,4 +46,4 @@ pnpm typecheck
 pnpm build     # 构建 Desktop 端 dist/gui-experimental.cjs
 ```
 
-TUI 端直接加载 `src/tui.tsx`。Desktop 2.2.5 与 CLI 2.3.0 已适配；升级 OpenCode 时同步调整 `@opencode/plugin` 依赖版本。
+TUI 端直接加载 `src/tui.tsx`。依赖已按 Desktop/CLI 2.4.x 构建；升级 OpenCode 时同步调整 `@opencode/plugin` 依赖版本。

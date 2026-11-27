@@ -29,9 +29,7 @@ export default Plugin.define({
 
     const unregister = context.ui.slot({
       append: "prompt.footer.status",
-      render: (input) => (
-        <Show when={visible(input.sessionID)}>{(snap) => <text>{label(snap())}</text>}</Show>
-      ),
+      render: (input) => <Show when={visible(input.sessionID)}>{(snap) => <text>{label(snap())}</text>}</Show>,
     });
 
     return () => {
